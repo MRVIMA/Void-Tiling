@@ -1,0 +1,140 @@
+{
+    "$schema":  "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.json",
+    "app_specific_configuration_path":  "$Env:KOMOREBI_CONFIG_HOME/applications.json",
+    "bar_configurations":  [
+                               "$Env:KOMOREBI_CONFIG_HOME/komorebi.bar.json",
+                               "$Env:KOMOREBI_CONFIG_HOME/komorebi.bar.top.json"
+                           ],
+    "window_hiding_behaviour":  "Cloak",
+    "cross_monitor_move_behaviour":  "Insert",
+    "mouse_follows_focus":  true,
+    "default_workspace_padding":  14,
+    "default_container_padding":  10,
+    "border":  true,
+    "border_width":  3,
+    "border_offset":  -1,
+    "border_style":  "Rounded",
+    "animation":  {
+                      "enabled":  true,
+                      "style":  "EaseOutCubic",
+                      "duration":  220,
+                      "fps":  60
+                  },
+    "transparency":  false,
+    "transparency_alpha":  225,
+    "theme":  {
+                  "palette":  "Custom",
+                  "colours":  {
+                                  "base_00":  "#050505",
+                                  "base_01":  "#0A0A0A",
+                                  "base_02":  "#151515",
+                                  "base_03":  "#2A2A2A",
+                                  "base_04":  "#606060",
+                                  "base_05":  "#C8C8C8",
+                                  "base_06":  "#A0A0A0",
+                                  "base_07":  "#F2EEEE",
+                                  "base_08":  "#FF2D2D",
+                                  "base_09":  "#E10600",
+                                  "base_0a":  "#FF1A1A",
+                                  "base_0b":  "#8B0000",
+                                  "base_0c":  "#3A3A3A",
+                                  "base_0d":  "#ED243E",
+                                  "base_0e":  "#522A35",
+                                  "base_0f":  "#61313D"
+                              },
+                  "single_border":  "Base0A",
+                  "stack_border":  "Base0B",
+                  "monocle_border":  "Base08",
+                  "floating_border":  "Base06",
+                  "unfocused_border":  "Base02",
+                  "unfocused_locked_border":  "Base0E",
+                  "stackbar_background":  "Base01",
+                  "stackbar_focused_text":  "Base0A",
+                  "stackbar_unfocused_text":  "Base04",
+                  "bar_accent":  "Base0A"
+              },
+    "stackbar":  {
+                     "height":  28,
+                     "mode":  "OnStack",
+                     "label":  "Title",
+                     "tabs":  {
+                                  "width":  260,
+                                  "font_family":  "Segoe UI Variable Text",
+                                  "font_size":  13
+                              }
+                 },
+    "monitors":  [
+                     {
+                         "workspaces":  [
+                                            {
+                                                "name":  "VOID",
+                                                "layout":  "Scrolling",
+                                                "layout_options":  {
+                                                                       "scrolling":  {
+                                                                                         "columns":  2,
+                                                                                         "center_focused_column":  false
+                                                                                     }
+                                                                   }
+                                            },
+                                            {
+                                                "name":  "CODE",
+                                                "layout":  "Scrolling",
+                                                "layout_options":  {
+                                                                       "scrolling":  {
+                                                                                         "columns":  3,
+                                                                                         "center_focused_column":  true
+                                                                                     }
+                                                                   }
+                                            },
+                                            {
+                                                "name":  "WEB",
+                                                "layout":  "Scrolling",
+                                                "layout_options":  {
+                                                                       "scrolling":  {
+                                                                                         "columns":  2,
+                                                                                         "center_focused_column":  false
+                                                                                     }
+                                                                   }
+                                            },
+                                            {
+                                                "name":  "STREAM",
+                                                "layout":  "BSP"
+                                            },
+                                            {
+                                                "name":  "MEDIA",
+                                                "layout":  "VerticalStack"
+                                            },
+                                            {
+                                                "name":  "CHAT",
+                                                "layout":  "Columns"
+                                            },
+                                            {
+                                                "name":  "NULL",
+                                                "layout":  "Grid"
+                                            }
+                                        ]
+                     },
+                     {
+                         "workspaces":  [
+                                            {
+                                                "name":  "ABYSS",
+                                                "layout":  "Scrolling",
+                                                "layout_options":  {
+                                                                       "scrolling":  {
+                                                                                         "columns":  2,
+                                                                                         "center_focused_column":  false
+                                                                                     }
+                                                                   }
+                                            },
+                                            {
+                                                "name":  "OPS",
+                                                "layout":  "BSP"
+                                            },
+                                            {
+                                                "name":  "AUX",
+                                                "layout":  "Columns"
+                                            }
+                                        ]
+                     }
+                 ]
+}

@@ -1,0 +1,83 @@
+{
+    "$schema":  "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.bar.json",
+    "font_family":  "Segoe UI Variable Text",
+    "font_size":  12,
+    "height":  33,
+    "monitor":  0,
+    "transparency_alpha":  235,
+    "theme":  {
+                  "palette":  "Custom",
+                  "colours":  {
+                                  "base_00":  "#050505",
+                                  "base_01":  "#0A0A0A",
+                                  "base_02":  "#151515",
+                                  "base_03":  "#2A2A2A",
+                                  "base_04":  "#606060",
+                                  "base_05":  "#C8C8C8",
+                                  "base_06":  "#A0A0A0",
+                                  "base_07":  "#F2EEEE",
+                                  "base_08":  "#FF2D2D",
+                                  "base_09":  "#E10600",
+                                  "base_0a":  "#FF1A1A",
+                                  "base_0b":  "#8B0000",
+                                  "base_0c":  "#3A3A3A",
+                                  "base_0d":  "#ED243E",
+                                  "base_0e":  "#522A35",
+                                  "base_0f":  "#61313D"
+                              },
+                  "accent":  "Base0A"
+              },
+    "left_widgets":  [
+                         {
+                             "Komorebi":  {
+                                              "workspaces":  {
+                                                                 "enable":  true,
+                                                                 "hide_empty_workspaces":  false
+                                                             },
+                                              "layout":  {
+                                                             "enable":  true
+                                                         },
+                                              "focused_window":  {
+                                                                     "enable":  true,
+                                                                     "show_icon":  true
+                                                                 }
+                                          }
+                         }
+                     ],
+    "right_widgets":  [
+                          {
+                              "Media":  {
+                                            "enable":  true
+                                        }
+                          },
+                          {
+                              "Network":  {
+                                              "enable":  true,
+                                              "show_activity":  true,
+                                              "show_total_activity":  false
+                                          }
+                          },
+                          {
+                              "Memory":  {
+                                             "enable":  true
+                                         }
+                          },
+                          {
+                              "Date":  {
+                                           "enable":  true,
+                                           "format":  "DayDateMonthYear"
+                                       }
+                          },
+                          {
+                              "Time":  {
+                                           "enable":  true,
+                                           "format":  "TwentyFourHour"
+                                       }
+                          },
+                          {
+                              "Battery":  {
+                                              "enable":  true
+                                          }
+                          }
+                      ]
+}

@@ -1,0 +1,87 @@
+.shell powershell
+
+# THE VOID // niri-style keybinds for komorebi
+# Mod = Alt (the Win key is reserved by Windows for most combos)
+
+# Reload
+alt + o                 : taskkill /f /im whkd.exe; Start-Process whkd -WindowStyle hidden
+alt + shift + o         : komorebic reload-configuration
+alt + i                 : komorebic toggle-shortcuts
+
+# Stream Mode: stop tiling and restore windows (turn back on from the tray icon)
+alt + shift + escape    : Start-Process powershell -WindowStyle Hidden -ArgumentList '-NoProfile -ExecutionPolicy Bypass -File "C:\Users\rvtec\Documents\THE VOID\11-Projects\02-Planning\VOID-Tiling\stream-mode.ps1"'
+
+# Launch
+alt + return            : Start-Process wt
+alt + e                 : Start-Process explorer
+
+# Windows
+alt + q                 : komorebic close
+alt + m                 : komorebic minimize
+
+# Focus (h/l move along the scrolling strip, j/k within a column)
+alt + h                 : komorebic focus left
+alt + j                 : komorebic focus down
+alt + k                 : komorebic focus up
+alt + l                 : komorebic focus right
+alt + shift + oem_4     : komorebic cycle-focus previous # oem_4 is [
+alt + shift + oem_6     : komorebic cycle-focus next # oem_6 is ]
+
+# Move
+alt + shift + h         : komorebic move left
+alt + shift + j         : komorebic move down
+alt + shift + k         : komorebic move up
+alt + shift + l         : komorebic move right
+alt + shift + return    : komorebic promote
+
+# Stack (niri: consume / expel window into column)
+alt + left              : komorebic stack left
+alt + down              : komorebic stack down
+alt + up                : komorebic stack up
+alt + right             : komorebic stack right
+alt + oem_1             : komorebic unstack # oem_1 is ;
+alt + oem_4             : komorebic cycle-stack previous # oem_4 is [
+alt + oem_6             : komorebic cycle-stack next # oem_6 is ]
+
+# Resize
+alt + oem_plus          : komorebic resize-axis horizontal increase
+alt + oem_minus         : komorebic resize-axis horizontal decrease
+alt + shift + oem_plus  : komorebic resize-axis vertical increase
+alt + shift + oem_minus : komorebic resize-axis vertical decrease
+
+# Scrolling strip width (visible columns)
+alt + ctrl + 1          : komorebic scrolling-layout-columns 1
+alt + ctrl + 2          : komorebic scrolling-layout-columns 2
+alt + ctrl + 3          : komorebic scrolling-layout-columns 3
+
+# Window state
+alt + t                 : komorebic toggle-float
+alt + f                 : komorebic toggle-monocle
+alt + shift + r         : komorebic retile
+alt + p                 : komorebic toggle-pause
+
+# Layouts
+alt + s                 : komorebic change-layout scrolling
+alt + b                 : komorebic change-layout bsp
+alt + g                 : komorebic change-layout grid
+alt + x                 : komorebic flip-layout horizontal
+alt + y                 : komorebic flip-layout vertical
+
+# Workspaces: VOID CODE WEB STREAM MEDIA CHAT NULL
+alt + 1                 : komorebic focus-workspace 0
+alt + 2                 : komorebic focus-workspace 1
+alt + 3                 : komorebic focus-workspace 2
+alt + 4                 : komorebic focus-workspace 3
+alt + 5                 : komorebic focus-workspace 4
+alt + 6                 : komorebic focus-workspace 5
+alt + 7                 : komorebic focus-workspace 6
+alt + oem_comma         : komorebic cycle-workspace previous
+alt + oem_period        : komorebic cycle-workspace next
+
+alt + shift + 1         : komorebic move-to-workspace 0
+alt + shift + 2         : komorebic move-to-workspace 1
+alt + shift + 3         : komorebic move-to-workspace 2
+alt + shift + 4         : komorebic move-to-workspace 3
+alt + shift + 5         : komorebic move-to-workspace 4
+alt + shift + 6         : komorebic move-to-workspace 5
+alt + shift + 7         : komorebic move-to-workspace 6
